@@ -1,0 +1,21 @@
+.box{
+    width: 200px;
+    height: 230px;
+    border: 1px solid red;
+}
+.green {
+    background-color: green;
+}
+.blue {
+    background-color: blue;
+}
+
+.big{
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    height: 500px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
